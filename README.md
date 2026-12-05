@@ -9,14 +9,13 @@ Entry for the make.fun competition
 one 1024×1024 image summing up the world news reported on
 Saturday 5 December 2026.
 
-The front page leads with the US F-16 lost near the Strait of Hormuz and
-its pilot recovered by an unmanned drone boat, then the Fujian tunnel
-fire that killed 26, the Papua unrest toll of at least 62, and the Sarov
-blast alongside missiles on Kyiv. Six shorter briefs cover John Bolton's
-prison sentence, the Ebola toll, the OECD growth forecast, Christine
-Lagarde and the World Economic Forum, hostages seized at a mine in
-Balochistan, and migrants lost off Tunisia. Events from late
-4 December are labelled as such in the image; see `SOURCES.md`.
+This dense edition carries 32 dated stories and 13 drawn scenes across
+six continents. Three leads cover the US F-16 lost near the Strait of
+Hormuz, Gambia voting on President Barrow's third term, and the Fujian
+tunnel fire that killed 26. Ten illustrated stories and nineteen briefs
+follow, with a numbered location map and an explicit date check:
+5 December events, late 4 December events and stories reported on
+5 December are labelled separately. See `SOURCES.md`.
 
 ## Run
 

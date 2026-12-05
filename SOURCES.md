@@ -47,3 +47,14 @@ Kim Jong Un's return from China (4 December) and the opening of the
 Wallis Annenberg Wildlife Crossing in California (2 December) were
 still circulating on 5 December but are not 5 December events, so they
 are not in the image.
+
+## Dense edition additions
+
+The 32-story edition adds reporting checked against Reuters, AP, AFP,
+CCTV, Xinhua, UEFA, the US Bureau of Labor Statistics, the OECD,
+Africa CDC and national authorities. Date discipline is shown in the
+image: `5 DEC` means the event, vote or announcement belongs to
+5 December; `LATE 4 DEC` and `REPORTED 5 DEC` are used where the event
+itself was earlier. Scheduled 5 December events are worded as scheduled,
+not as completed results. Older circulating stories were excluded rather
+than relabelled.
