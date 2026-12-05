@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
-EXPECTED_SHA256 = "f30ffd47542bed29aeea171a5f8fdce6edff99c5772eb738ef90064f1e97e456"
+EXPECTED_SHA256 = "816ff0f9371554cd8912c8a3b87da1b4e3cf53652dde7df25635a0ab2e172a86"
 
 
 def main() -> int:
